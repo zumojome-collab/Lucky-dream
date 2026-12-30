@@ -1,0 +1,5 @@
+[
+ {"term":"ฟันแตก","canonical_term":"ฟันหัก","category_id":"CAT-08","relation":"near_synonym","review_status":"needs_editor_review"},
+ {"term":"ฟันหน้าหัก","canonical_term":"ฟันหัก","category_id":"CAT-08","relation":"specific_variant","review_status":"needs_editor_review"},
+ {"term":"ฟันหักแล้วหลุด","canonical_term":"ฟันหัก","category_id":"CAT-08","relation":"event_variant","review_status":"needs_editor_review"}
+]

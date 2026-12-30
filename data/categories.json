@@ -1,0 +1,22 @@
+[
+ {"category_id":"CAT-01","slug":"food-drink","name":"อาหารและเครื่องดื่ม","target_records":250},
+ {"category_id":"CAT-02","slug":"fruit-vegetables","name":"ผลไม้และพืชผัก","target_records":200},
+ {"category_id":"CAT-03","slug":"land-animals","name":"สัตว์บก","target_records":300},
+ {"category_id":"CAT-04","slug":"water-birds-animals","name":"สัตว์น้ำและสัตว์ปีก","target_records":200},
+ {"category_id":"CAT-05","slug":"ghosts-spirits","name":"ผีและวิญญาณ","target_records":250},
+ {"category_id":"CAT-06","slug":"deities-religion","name":"เทพ สิ่งศักดิ์สิทธิ์ และศาสนา","target_records":250},
+ {"category_id":"CAT-07","slug":"emotions","name":"อารมณ์และความรู้สึก","target_records":200},
+ {"category_id":"CAT-08","slug":"body-teeth-organs","name":"ร่างกาย ฟัน และอวัยวะ","target_records":300},
+ {"category_id":"CAT-09","slug":"accidents-injuries","name":"อุบัติเหตุและการบาดเจ็บ","target_records":300},
+ {"category_id":"CAT-10","slug":"fire-disasters","name":"ไฟไหม้และภัยพิบัติ","target_records":200},
+ {"category_id":"CAT-11","slug":"water-events","name":"น้ำและเหตุการณ์เกี่ยวกับน้ำ","target_records":250},
+ {"category_id":"CAT-12","slug":"money-valuables","name":"เงิน ทอง และทรัพย์สิน","target_records":250},
+ {"category_id":"CAT-13","slug":"love-marriage","name":"ความรักและการแต่งงาน","target_records":200},
+ {"category_id":"CAT-14","slug":"family-people","name":"ครอบครัวและบุคคล","target_records":250},
+ {"category_id":"CAT-15","slug":"birth-death-funeral","name":"การเกิด ความตาย และงานศพ","target_records":200},
+ {"category_id":"CAT-16","slug":"house-buildings-places","name":"บ้าน อาคาร และสถานที่","target_records":250},
+ {"category_id":"CAT-17","slug":"vehicles","name":"รถยนต์และยานพาหนะ","target_records":250},
+ {"category_id":"CAT-18","slug":"travel","name":"การเดินทาง","target_records":200},
+ {"category_id":"CAT-19","slug":"jobs-life-events","name":"อาชีพและเหตุการณ์ในชีวิต","target_records":200},
+ {"category_id":"CAT-20","slug":"objects-general-events","name":"สิ่งของและเหตุการณ์ทั่วไป","target_records":200}
+]

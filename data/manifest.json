@@ -1,0 +1,14 @@
+{
+  "product": "Lucky Dream — Independent PWA v1.0",
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0-alpha",
+  "language": "th-TH",
+  "target_dream_records": 5000,
+  "current_dream_records": 1,
+  "category_count": 20,
+  "category_allocation_total": 4700,
+  "reserve_records": 300,
+  "generated_at": "2026-12-30",
+  "status": "v1_app_ready_dataset_in_progress",
+  "important": "App version 1.0 is implemented. The source-backed dream dataset currently contains one reviewed sample; 5,000 is a planned target, not a completed database."
+}
