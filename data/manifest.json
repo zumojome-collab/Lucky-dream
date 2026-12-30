@@ -1,14 +1,16 @@
 {
-  "product": "Lucky Dream — Independent PWA v1.0",
-  "schema_version": "1.0.0",
-  "dataset_version": "0.1.0-alpha",
+  "product": "Lucky Dream — Independent PWA v1.1",
+  "schema_version": "1.1.0",
+  "dataset_version": "1.1.0-editorial-expansion",
   "language": "th-TH",
   "target_dream_records": 5000,
-  "current_dream_records": 1,
+  "current_dream_records": 1001,
   "category_count": 20,
   "category_allocation_total": 4700,
   "reserve_records": 300,
   "generated_at": "2026-12-30",
-  "status": "v1_app_ready_dataset_in_progress",
-  "important": "App version 1.0 is implemented. The source-backed dream dataset currently contains one reviewed sample; 5,000 is a planned target, not a completed database."
+  "status": "v1.1_expanded_search_index_editorial_content",
+  "important": "Contains one source-transcribed sample record and 1,000 editorial symbolic search entries. Editorial entries are not transcriptions from traditional dream books, have no sourced lucky numbers, and are clearly labeled as such. 5,000 remains a future target.",
+  "source_verified_records": 1,
+  "editorial_symbolic_records": 1000
 }
